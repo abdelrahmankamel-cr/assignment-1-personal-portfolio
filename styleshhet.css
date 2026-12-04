@@ -1,0 +1,111 @@
+body {
+  background-color: lightgray;
+  font-family: Arial;
+}
+
+header.header {
+  background-color: navy;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.nav-links a {
+  display: inline-block;
+  color: white;
+  background-color: blue;
+  padding: 5px 10px;
+  margin: 5px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.card {
+  background-color: white;
+  width: 80%;
+  margin: 20px auto;
+  padding: 20px;
+  border: 2px solid gray;
+  border-radius: 10px;
+}
+
+.card h2 {
+  color: navy;
+}
+
+.about-content::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  float: left;
+  margin-right: 20px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+#skills h3 {
+  color: blue;
+}
+
+.my-experience {
+  background-color: lightblue;
+  padding: 15px;
+  border: 2px solid blue;
+  border-radius: 10px;
+}
+
+.exp-icon {
+  width: 50px;
+  height: 50px;
+  float: left;
+  margin-right: 10px;
+}
+
+.company {
+  color: blue;
+}
+
+.duration {
+  color: gray;
+}
+
+.expierence-description {
+  clear: both;
+  padding-top: 10px;
+}
+
+.my-experience .expierence {
+  margin-top: 20px;
+}
+
+.contact-card {
+  background-color: navy;
+  color: white;
+}
+
+.contact-card h2 {
+  color: white;
+}
+
+.contact-btn {
+  display: inline-block;
+  background-color: blue;
+  color: white;
+  padding: 8px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+}
